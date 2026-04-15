@@ -71,7 +71,7 @@ Os testes podem ser realizados utilizando o Postman ou qualquer ferramenta de re
 ## ▶️ Rodando a aplicação
 
 - Clonar repositório
-git clone https://github.com/alinasobral
+git clone https://github.com/alinasobral/crud-clientes-api.git
 - Acessar a pasta do projeto crud-clientes-api
 -  No terminal, execute:
 ```bash
