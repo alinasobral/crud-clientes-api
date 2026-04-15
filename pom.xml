@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.devsuperior</groupId>
-    <artifactId>dscommerce</artifactId>
+    <artifactId>desafiocruddeclientes</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>dscommerce</name>
-    <description>dscommerce</description>
+    <name>desafiocruddeclientes</name>
+    <description>API REST para CRUD de clientes</description>
     <url/>
     <licenses>
         <license/>
