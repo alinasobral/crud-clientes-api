@@ -13,7 +13,7 @@ Projeto desenvolvido como parte do curso da DevSuperior (Prof. Nélio Alves), co
 
 ## 📚 Descrição do projeto
 
-A aplicação simula o gerenciamento de clientes por meio de um **CRUD completo**, utilizando web services REST para operações de criação, leitura, atualização e remoção de dados.
+Esta API REST realiza o gerenciamento de clientes por meio de um **CRUD completo**, utilizando web services REST para operações de criação, leitura, atualização e remoção de dados.
 
 ## 🧠 Conceitos aplicados
 - Arquitetura em camadas (Controller, Service, Repository)
@@ -71,7 +71,7 @@ Os testes podem ser realizados utilizando o Postman ou qualquer ferramenta de re
 ## ▶️ Rodando a aplicação
 
 - Clonar repositório
-git clone https://github.com/seu-usuario/alinasobral.git
+git clone https://github.com/alinasobral
 - Acessar a pasta do projeto crud-clientes-api
 -  No terminal, execute:
 ```bash
